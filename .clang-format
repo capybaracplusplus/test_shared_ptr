@@ -70,7 +70,7 @@ ForEachMacros:
   - foreach
   - Q_FOREACH
   - BOOST_FOREACH
-IfMacros: []
+IfMacros: [ ]
 IncludeBlocks: Regroup
 IncludeCategories:
   # Internal project headers
@@ -114,7 +114,7 @@ PenaltyExcessCharacter: 1000000
 PenaltyReturnTypeOnItsOwnLine: 60
 PointerAlignment: Left
 QualifierAlignment: Custom
-QualifierOrder: ['friend', 'inline', 'static', 'constexpr', 'const', 'volatile', 'type']
+QualifierOrder: [ 'friend', 'inline', 'static', 'constexpr', 'const', 'volatile', 'type' ]
 ReferenceAlignment: Pointer
 ReflowComments: true
 RemoveBracesLLVM: false
@@ -156,7 +156,7 @@ SpacesInLineCommentPrefix:
   Maximum: 1
 SpacesInParentheses: false
 SpacesInSquareBrackets: false
-StatementAttributeLikeMacros: ['emit']
+StatementAttributeLikeMacros: [ 'emit' ]
 StatementMacros:
   - Q_UNUSED
   - QT_REQUIRE_VERSION
